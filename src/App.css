@@ -1,0 +1,909 @@
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f172a;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.phone-frame {
+  width: 375px;
+  height: 700px;
+  background: #f9fafb;
+  border-radius: 32px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.5);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.phone-header {
+  height: 56px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+.app-title {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.phone-screen {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.screen-content h2 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.screen-content p {
+  margin-bottom: 12px;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.card {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.card small {
+  display: block;
+  margin-top: 4px;
+  color: #6b7280;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+}
+
+.list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tab-bar {
+  height: 56px;
+  display: flex;
+  border-top: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+.tab-button {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.tab-button.active {
+  font-weight: 600;
+  border-top: 2px solid #2563eb;
+}
+
+/* 홈 화면 기본 레이아웃 */
+.home-container {
+  padding: 16px;
+  text-align: center;
+}
+
+/* 메인 아이콘 */
+.icon-wrap {
+  margin-top: 20px;
+  margin-bottom: 12px;
+}
+.circle-icon {
+  width: 80px;
+  height: 80px;
+  background: #2563eb;
+  border-radius: 50%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  color: white;
+}
+
+.main-title {
+  font-size: 20px;
+  margin: 6px 0;
+  font-weight: 600;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* 이어폰 상태 카드 */
+.status-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.status-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-icon {
+  font-size: 22px;
+}
+
+.status-title {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.status-desc {
+  color: #22c55e;
+  font-size: 13px;
+}
+
+.status-badge {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+/* 소리 수준 */
+.sound-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  padding: 0 4px;
+  color: #374151;
+  font-weight: 500;
+}
+
+/* 그래프 */
+.sound-graph {
+  height: 120px;
+  background: #f3f4f6;
+  border-radius: 16px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-evenly;
+  margin-bottom: 24px;
+}
+
+.bar {
+  width: 6px;
+  border-radius: 4px;
+}
+
+.gray {
+  background: #d1d5db;
+}
+.green {
+  background: #22c55e;
+}
+.yellow {
+  background: #fbbf24;
+}
+.red {
+  background-color: #ef4444;
+}
+
+
+/* 민감도 카드 */
+.sensitivity-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 16px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.sens-left {
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+.sens-title {
+  font-weight: 600;
+}
+
+.sens-desc {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.toggle-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.label-off,
+.label-on {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* 스위치 */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 46px;
+  height: 24px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #d1d5db;
+  transition: 0.2s;
+  border-radius: 24px;
+}
+
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.2s;
+}
+
+input:checked + .slider {
+  background-color: #2563eb;
+}
+
+input:checked + .slider::before {
+  transform: translateX(22px);
+}
+
+/* 버튼 */
+.alert-button {
+  width: 100%;
+  border: 2px solid #f59e0b;
+  color: #b45309;
+  background: #fff7ed;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* === History Screen === */
+
+.history-container {
+  padding: 16px;
+}
+
+.history-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+
+.history-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+/* 상단 요약 카드 */
+.history-summary-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.history-summary-card {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  padding: 12px 8px;
+  text-align: center;
+}
+
+.summary-value {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.summary-label {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* 감지 이벤트 카드 리스트 */
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.history-item {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  padding: 12px 12px;
+}
+
+.history-item-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.history-left {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.history-icon-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: #eff6ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.history-icon {
+  font-size: 18px;
+}
+
+.history-type {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.reliability-badge {
+  display: inline-block;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  margin-bottom: 4px;
+}
+
+.reliability-high {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.reliability-mid {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.reliability-low {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.history-location {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.history-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.time-icon {
+  font-size: 13px;
+}
+
+.time-text {
+  font-size: 12px;
+}
+
+/* === Settings Screen Styling === */
+
+.settings-container {
+  padding: 16px;
+}
+
+.settings-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.settings-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+/* 카드 공통 */
+.settings-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.card-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.card-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+}
+
+.card-icon.green {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.card-icon.blue {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.card-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.card-desc {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.card-status-icon {
+  text-align: right;
+  font-size: 18px;
+  color: #22c55e;
+}
+
+/* 슬라이더 */
+.sensitivity-slider {
+  width: 100%;
+  margin: 8px 0;
+  appearance: none;
+  height: 6px;
+  border-radius: 4px;
+  background: #e5e7eb; /* 기본 트랙 색 – 실제 색은 style={sliderStyle}이 덮어씀 */
+}
+
+.sensitivity-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border: 2px solid #000;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+
+.sensitivity-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* 감지할 소리 종류 섹션 */
+.section-header {
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.section-desc {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* 토글 항목 */
+.toggle-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.toggle-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.toggle-desc {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* 테스트 카드 */
+.test-card {
+  background: #fffbeb;
+  border: 1px solid #f59e0b;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 100px;
+}
+
+.test-header {
+  margin-bottom: 10px;
+}
+
+.test-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #b45309;
+}
+
+.test-desc {
+  font-size: 12px;
+  color: #92400e;
+}
+
+/* 테스트 버튼 */
+.test-button {
+  width: 100%;
+  background: #fbbf24;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #78350f;
+  cursor: pointer;
+}
+
+/* 이어폰 상태 ON/OFF 색상 변경 */
+
+.status-card.on {
+  border: 1px solid #d1fae5;
+  background: #f0fdf4;
+}
+
+.status-card.off {
+  border: 1px solid #fed7aa;
+  background: #fffbeb;
+}
+
+.status-icon.green {
+  color: #16a34a;
+}
+
+.status-icon.orange {
+  color: #ea580c;
+}
+
+.status-desc.green-text {
+  color: #16a34a;
+}
+
+.status-desc.orange-text {
+  color: #ea580c;
+}
+
+/* ON/OFF 버튼 스타일 */
+.status-toggle {
+  border: none;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.toggle-on {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.toggle-off {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.alert-container {
+  padding: 16px;
+}
+
+.alert-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.alert-desc {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+.alert-box {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.alert-message {
+  font-size: 14px;
+  color: #1f2937;
+}
+
+.alert-primary {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* === Alert Screen === */
+
+.alert-root {
+  position: relative;
+  margin: -16px;              /* phone-screen의 padding 제거 느낌 */
+  padding: 16px 16px 80px;
+  min-height: 100%;
+  background: linear-gradient(to bottom, #7f1d1d, #111827);
+  color: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 상단 노란 경고 배너 */
+.alert-warning {
+  background: #facc15;
+  border-radius: 16px;
+  padding: 12px 14px;
+  color: #1f2937;
+}
+
+.alert-warning-title {
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+.alert-warning-sub {
+  font-size: 12px;
+}
+
+/* 중앙 카드 */
+.alert-card {
+  margin-top: 8px;
+  background: linear-gradient(to bottom, rgba(248, 113, 113, 0.4), rgba(127, 29, 29, 0.6));
+  border-radius: 24px;
+  padding: 20px 18px;
+  border: 1px solid rgba(248, 250, 252, 0.15);
+}
+
+.alert-card-title {
+  font-size: 13px;
+  color: #e5e7eb;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.alert-detected-text {
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.alert-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #b91c1c;
+  color: #fee2e2;
+  font-size: 12px;
+  margin: 0 auto 14px;
+  display: flex;
+  justify-content: center;
+}
+
+.status-dot {
+  font-size: 10px;
+}
+
+.alert-divider {
+  height: 1px;
+  background: rgba(248, 250, 252, 0.15);
+  margin: 8px 0 10px;
+}
+
+.alert-section-label {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.alert-confidence-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.conf-chip {
+  flex: 1;
+  border-radius: 999px;
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 11px;
+}
+
+.conf-chip-active {
+  background: rgba(248, 250, 252, 0.15);
+}
+
+.conf-chip-disabled {
+  background: rgba(15, 23, 42, 0.4);
+  opacity: 0.7;
+}
+
+.conf-badge {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.conf-chip-active .conf-badge {
+  background: #ef4444;
+  color: #f9fafb;
+}
+
+.conf-chip-disabled .conf-badge {
+  background: #4b5563;
+  color: #e5e7eb;
+}
+
+.conf-text-main {
+  font-size: 11px;
+}
+
+/* 이어폰 볼륨 카드 */
+.alert-volume-card {
+  margin-top: 4px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(248, 250, 252, 0.25);
+  background: rgba(15, 23, 42, 0.7);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.volume-icon {
+  font-size: 18px;
+}
+
+.volume-text {
+  color: #e5e7eb;
+}
+
+/* 하단 닫기 바 */
+.alert-close-bar {
+  position: absolute;
+  bottom: 56px; /* 탭바 바로 위에 올라오도록 */
+  left: 16px;
+  right: 16px;
+  height: 44px;
+  background: #f9fafb;
+  border-radius: 16px 16px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #111827;
+  cursor: pointer;
+}
+
+.close-x {
+  font-size: 16px;
+}
+
+.close-text {
+  font-weight: 500;
+}
+
+/* 신뢰도별 배경 */
+.alert-bg-high {
+  background: linear-gradient(to bottom, #7f1d1d, #111827);
+}
+
+.alert-bg-mid {
+  background: linear-gradient(to bottom, #facc15, #b45309);
+}
+
+.alert-bg-low {
+  background: linear-gradient(to bottom, #6b7280, #1f2937);
+}
+
+/* 칩 색상 */
+.conf-chip-high .conf-badge {
+  background: #ef4444;
+  color: #fff;
+}
+
+.conf-chip-mid .conf-badge {
+  background: #facc15;
+  color: #78350f;
+}
+
+.conf-chip-disabled .conf-badge {
+  background: #4b5563;
+  color: #e5e7eb;
+}
